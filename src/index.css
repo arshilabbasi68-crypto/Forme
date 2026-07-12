@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bodoni Moda", serif;
+  --font-sans: "Switzer", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  /* tea_green */
+  --color-tea_green-100: #1f351f;
+  --color-tea_green-200: #3d6a3d;
+  --color-tea_green-300: #5c9f5c;
+  --color-tea_green-400: #90bf90;
+  --color-tea_green-500: #c6dec6;
+  --color-tea_green-600: #d0e4d0;
+  --color-tea_green-700: #dcebdc;
+  --color-tea_green-800: #e8f2e8;
+  --color-tea_green-900: #f3f8f3;
+  --color-tea_green: #c6dec6;
+
+  /* dusty_olive */
+  --color-dusty_olive-100: #171a17;
+  --color-dusty_olive-200: #2f342e;
+  --color-dusty_olive-300: #464e45;
+  --color-dusty_olive-400: #5e685c;
+  --color-dusty_olive-500: #758173;
+  --color-dusty_olive-600: #909b8f;
+  --color-dusty_olive-700: #acb4ab;
+  --color-dusty_olive-800: #c8cdc7;
+  --color-dusty_olive-900: #e3e6e3;
+  --color-dusty_olive: #758173;
+
+  /* dusty_olive_deep (2nd dusty_olive in original palette) */
+  --color-dusty_olive_deep-100: #141915;
+  --color-dusty_olive_deep-200: #28312a;
+  --color-dusty_olive_deep-300: #3d4a3e;
+  --color-dusty_olive_deep-400: #516353;
+  --color-dusty_olive_deep-500: #647a67;
+  --color-dusty_olive_deep-600: #819884;
+  --color-dusty_olive_deep-700: #a1b2a3;
+  --color-dusty_olive_deep-800: #c0ccc2;
+  --color-dusty_olive_deep-900: #e0e5e0;
+  --color-dusty_olive_deep: #647a67;
+
+  /* carbon_black */
+  --color-carbon_black-100: #060706;
+  --color-carbon_black-200: #0c0e0c;
+  --color-carbon_black-300: #121512;
+  --color-carbon_black-400: #191c19;
+  --color-carbon_black-500: #1f241f;
+  --color-carbon_black-600: #485348;
+  --color-carbon_black-700: #718271;
+  --color-carbon_black-800: #a0aca0;
+  --color-carbon_black-900: #d0d6d0;
+  --color-carbon_black: #1f241f;
+
+  /* charcoal_brown */
+  --color-charcoal_brown-100: #0c0e0c;
+  --color-charcoal_brown-200: #181b18;
+  --color-charcoal_brown-300: #242924;
+  --color-charcoal_brown-400: #313630;
+  --color-charcoal_brown-500: #3c433b;
+  --color-charcoal_brown-600: #616c60;
+  --color-charcoal_brown-700: #879385;
+  --color-charcoal_brown-800: #afb7ae;
+  --color-charcoal_brown-900: #d7dbd6;
+  --color-charcoal_brown: #3c433b;
+
+  /* muted_teal */
+  --color-muted_teal-100: #1c221a;
+  --color-muted_teal-200: #38432e;
+  --color-muted_teal-300: #54654f;
+  --color-muted_teal-400: #70876a;
+  --color-muted_teal-500: #8fa38a;
+  --color-muted_teal-600: #a5b5a1;
+  --color-muted_teal-700: #bcc8b9;
+  --color-muted_teal-800: #d2dad0;
+  --color-muted_teal-900: #e9ede8;
+  --color-muted_teal: #8fa38a;
+
+  /* celadon */
+  --color-celadon-100: #1f2c1b;
+  --color-celadon-200: #3f5936;
+  --color-celadon-300: #5e8551;
+  --color-celadon-400: #81aa74;
+  --color-celadon-500: #a9c5a0;
+  --color-celadon-600: #bad0b3;
+  --color-celadon-700: #ccdcc6;
+  --color-celadon-800: #dde8d9;
+  --color-celadon-900: #eef3ec;
+  --color-celadon: #a9c5a0;
+
+  /* celadon_light (2nd celadon in original palette) */
+  --color-celadon_light-100: #20311d;
+  --color-celadon_light-200: #406239;
+  --color-celadon_light-300: #609356;
+  --color-celadon_light-400: #8ab581;
+  --color-celadon_light-500: #b8d2b3;
+  --color-celadon_light-600: #c6dbc1;
+  --color-celadon_light-700: #d4e4d1;
+  --color-celadon_light-800: #e2ede0;
+  --color-celadon_light-900: #f1f6f0;
+  --color-celadon_light: #b8d2b3;
+}
